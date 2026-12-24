@@ -1,38 +1,45 @@
 {
-    "name": "loantap/aws",	
-    "license": "GPL-3.0-or-later",
-    "type": "awesome-handler",
-    "description": "AWS s3,ses,sns,sqs integration for Awesome enterprise",
-	"keywords": ["WordPress", "Low Code"," Awesome Enterprise","Shortcode","AWS S3","AWS SNS","AWS SQS"],
+	"name": "loantap/aws",
+	"license": "GPL-3.0-or-later",
+	"type": "awesome-handler",
+	"description": "AWS s3,ses,sns,sqs integration for Awesome enterprise",
+	"keywords": [
+		"WordPress",
+		"Low Code",
+		" Awesome Enterprise",
+		"Shortcode",
+		"AWS S3",
+		"AWS SNS",
+		"AWS SQS"
+	],
 	"homepage": "https://getawesomestudio.com/",
 	"authors": [
 		{
-            "name": "Loantap",
-            "homepage": "https://loantap.in/"
-        }
-       
-    ],
-	 "support": {
-        "docs": "https://www.getawesomestudio.com/enterprise-tutorial/"
-    },
-    "require": {
-        "php": ">=8.0",
-        "composer/installers": "~1.0",
-        "oomphinc/composer-installers-extender": "^2.0",
-        "aws/aws-sdk-php": "^3.171",
+			"name": "Loantap",
+			"homepage": "https://loantap.in/"
+		}
+	],
+	"support": {
+		"docs": "https://www.getawesomestudio.com/enterprise-tutorial/"
+	},
+	"require": {
+		"php": ">=8.0",
+		"composer/installers": "^2.4",
+		"oomphinc/composer-installers-extender": "^2.0.1",
+		"aws/aws-sdk-php": "^3.171",
 		"ext-mailparse": "*",
-		"php-mime-mail-parser/php-mime-mail-parser" :"^10.0"
-    },
-	 "extra": { 
+		"php-mime-mail-parser/php-mime-mail-parser": "^10.0"
+	},
+	"extra": {
 		"installer-name": "aws"
-    },
-    "config": {
+	},
+	"config": {
 		"process-timeout": 600,
-        "sort-packages": true,
-        "allow-plugins": {
-            "composer/installers": true,
-            "oomphinc/composer-installers-extender": true
-        }
-    },
+		"sort-packages": true,
+		"allow-plugins": {
+			"composer/installers": true,
+			"oomphinc/composer-installers-extender": true
+		}
+	},
 	"prefer-stable": true
 }
